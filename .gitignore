@@ -1,0 +1,4 @@
+wind_power/node_modules
+.venv
+backend/models/wind_model.pkl
+*__pycache__
